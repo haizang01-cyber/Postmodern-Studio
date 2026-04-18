@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#f1d8b6"/>
+  <rect x="0" y="0" width="1600" height="160" fill="#b84f46"/>
+  <rect x="0" y="740" width="1600" height="160" fill="#b84f46"/>
+  <rect x="160" y="170" width="1280" height="560" fill="#f8e8d2"/>
+  <rect x="250" y="240" width="1100" height="420" fill="#97ad9d"/>
+  <rect x="790" y="240" width="20" height="420" fill="#f8e8d2"/>
+  <rect x="250" y="438" width="1100" height="24" fill="#f8e8d2"/>
+
+  <rect x="380" y="300" width="130" height="70" fill="#7c9390"/>
+  <rect x="1090" y="300" width="130" height="70" fill="#7c9390"/>
+  <rect x="380" y="520" width="130" height="70" fill="#7c9390"/>
+  <rect x="1090" y="520" width="130" height="70" fill="#7c9390"/>
+
+  <circle cx="800" cy="360" r="68" fill="#dd8f70"/>
+  <rect x="730" y="430" width="140" height="108" rx="18" fill="#efc39e"/>
+  <rect x="744" y="446" width="112" height="34" rx="8" fill="#f8e8d2" opacity="0.7"/>
+
+  <text x="800" y="810" text-anchor="middle" fill="#8f433d" font-size="24" font-family="Arial, sans-serif" letter-spacing="8">PASTEL / CENTER AXIS / STORYBOOK CONTROL</text>
+</svg>

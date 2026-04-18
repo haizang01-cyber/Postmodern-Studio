@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="cold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#aab4bc"/>
+      <stop offset="42%" stop-color="#5e6972"/>
+      <stop offset="100%" stop-color="#101418"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#cold)"/>
+  <rect x="0" y="0" width="1600" height="900" fill="#0e1317" opacity="0.34"/>
+  <circle cx="1210" cy="208" r="170" fill="#d5d9da" opacity="0.18"/>
+
+  <path d="M0 630 C250 600 360 500 560 520 C790 542 920 452 1120 470 C1320 488 1430 430 1600 400 L1600 900 L0 900 Z" fill="#1b2128"/>
+  <path d="M690 180 L830 620 L950 620 L818 220 Z" fill="#d9cfbe" opacity="0.24"/>
+  <rect x="220" y="280" width="210" height="400" fill="#20262d" opacity="0.84"/>
+  <rect x="1170" y="240" width="240" height="440" fill="#1b2127" opacity="0.88"/>
+  <rect x="980" y="260" width="70" height="420" fill="#d2d7db" opacity="0.12"/>
+  <text x="120" y="118" fill="#d5dde5" font-size="24" font-family="Arial, sans-serif" letter-spacing="8">SCALE / DREAD / LOW-SATURATION IMMENSITY</text>
+</svg>
